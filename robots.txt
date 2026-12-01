@@ -11,5 +11,4 @@ Disallow: /*.xml$
 
 Sitemap: https://merch.projektemacher.org/sitemap.xml
 
-
 llms-txt: https://merch.projektemacher.org/llms.txt
